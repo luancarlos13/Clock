@@ -57,9 +57,9 @@ Este projeto foi criado com foco em:
 
 # 🖇️ Links 
 
-Repositório: 
+Repositório: https://github.com/luancarlos13/Clock
 
-Deploy do Projeto: 
+Deploy do Projeto: https://luancarlos13.github.io/Clock/
 
 
 
